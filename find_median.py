@@ -1,4 +1,4 @@
-#Assignment 5a
+#Assignment 5b
 #Author: Fang Zhao
 #GitHub username: zhaof
 #Description: Write a function that takes as a parameter a list of numbers
