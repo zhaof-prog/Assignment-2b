@@ -23,6 +23,6 @@ def find_median(num_list):
         return (sorted_list[middle - 1] + sorted_list[middle]) / 2
 
 # Step 4: test
-some_nums = [13, 7, -3, 82, 4]
-result = find_median(some_nums)
-print(result)
+#some_nums = [13, 7, -3, 82, 4]
+#result = find_median(some_nums)
+#print(result)
