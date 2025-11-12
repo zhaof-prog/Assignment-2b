@@ -62,4 +62,5 @@ def word_length_std_dev(text):
 #print(word_length_std_dev("cat   dog  elephant"))
 #print(word_length_std_dev("cat dog elephant"))
 #print(word_length_std_dev("we love python"))
+#print(word_length_std_dev("          we love python"))
 
